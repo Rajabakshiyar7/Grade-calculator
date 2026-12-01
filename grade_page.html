@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>School grade page </title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1> Subject Marks</h1>
+        <label>English</label><br>
+        <input type="number" id="english" min="0" max="100"><br><br>
+
+        <label>Maths</label><br>
+        <input type="number" id="maths" min="0" max="100"><br><br>
+
+        <label>Science</label><br>
+        <input type="number" id="science" min="0" max="100"><br><br>
+        
+        <label>Social</label><br>
+        <input type="number" id="social" min="0" max="100"><br><br>
+
+        <label>General Knowledge</label><br>
+        <input type="number" id="gk" min="0" max="100"><br><br>
+
+        <p>Total Marks: <span id="Marks">0</span></p>
+        <p> Grade:<span id="Grade">0</span></p>
+
+
+        <button onclick="calculate()" id="button">Calculate</button>
+
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>
